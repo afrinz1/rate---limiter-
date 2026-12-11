@@ -54,7 +54,7 @@ shared**: correct under concurrent traffic and consistent across workers.
 
 ## Data model
 
-**PostgreSQL (durable)**
+**SQLlite3 (durable)**
 
 - **User** — the account.
 - **APIKey** — `key_hash` (SHA-256), `prefix`, `is_active`, `expires_at`. The raw
